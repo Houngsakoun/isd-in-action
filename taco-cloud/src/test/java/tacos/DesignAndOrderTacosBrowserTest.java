@@ -96,7 +96,7 @@ public class DesignAndOrderTacosBrowserTest {
     assertThat(wraps.size()).isEqualTo(3);
     assertIngredient(wrapGroup, 0, "FLTO", "Flour Tortilla");
     assertIngredient(wrapGroup, 1, "COTO", "Corn Tortilla");
-    assertIngredient(wrapGroup, 2, "WWTo", "Whole Wheat Tortilla");
+    assertIngredient(wrapGroup, 2, "WWTO", "Whole Wheat Tortilla");
 
     
     WebElement proteinGroup = browser.findElement(By.cssSelector("div.ingredient-group#proteins"));
