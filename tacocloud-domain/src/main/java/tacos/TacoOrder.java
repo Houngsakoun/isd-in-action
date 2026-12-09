@@ -1,7 +1,7 @@
 package tacos;
 
-import java.math.BigDecimal;
 import java.io.Serializable;
+import java.math.BigDecimal;
 import java.util.ArrayList;
 import java.util.Date;
 import java.util.List;
@@ -33,9 +33,6 @@ public class TacoOrder implements Serializable {
 
   private Date placedAt = new Date();
   
-  @ManyToOne
-  private User user;
-
   @ManyToOne
   private User user;
 

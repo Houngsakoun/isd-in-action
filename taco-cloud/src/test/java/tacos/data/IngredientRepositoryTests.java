@@ -1,7 +1,5 @@
 package tacos.data;
 
-import java.math.BigDecimal;
-
 import static org.assertj.core.api.Assertions.assertThat;
 
 import java.util.Optional;
